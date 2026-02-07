@@ -1,0 +1,2 @@
+Looking for a Python developer with experience in Flask, NLP,
+machine learning, and text similarity techniques like TF-IDF.

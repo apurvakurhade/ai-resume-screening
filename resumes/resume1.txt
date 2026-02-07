@@ -1,0 +1,2 @@
+Python developer skilled in Flask, machine learning, and NLP.
+Built AI projects involving resume screening systems.
